@@ -1,0 +1,3 @@
+https://example.com
+https://example.org/page1
+https://example.net/blog
